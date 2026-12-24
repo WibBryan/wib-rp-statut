@@ -1,0 +1,102 @@
+{
+  "Online": false,
+  "Players": 0,
+  "MaxPlayers": 0,
+  "Map": "",
+  "ServerName": "",
+  "Code": "",
+  "HostSteamId": "",
+  "Version": "0.7.0",
+  "Protocol": 11,
+  "ConnectedNames": [],
+  "WhitelistEnabled": true,
+  "Whitelist": [
+    "76561199441046302",
+    "76561199446533321",
+    "76561198721871202",
+    "76561199142160974",
+    "76561198760806719",
+    "76561198641740649",
+    "76561199473230225",
+    "76561198696342794",
+    "76561198749196427",
+    "76561198709374606",
+    "76561198331201561",
+    "76561198978120901"
+  ],
+  "Refused": {},
+  "WlReset": "2026-11-11T21:22:10Z",
+  "Characters": {
+    "76561198978120901": {
+      "Name": "Bryan Wib",
+      "Job": "Armurier",
+      "Grade": "Vendeur",
+      "Phone": "555-4947",
+      "Since": "2026-11-05T17:43:46.5307892+01:00"
+    },
+    "76561198641740649": {
+      "Name": "Chris Devis",
+      "Job": "Armurier",
+      "Grade": "Patron",
+      "Phone": "555-7514",
+      "Since": "2026-11-06T03:58:44.3869708+01:00"
+    },
+    "76561199473230225": {
+      "Name": "Kardo Gz",
+      "Job": "Police",
+      "Grade": "Agent",
+      "Phone": "555-7809",
+      "Since": "2026-11-07T22:01:50.2439253+01:00"
+    },
+    "76561198696342794": {
+      "Name": "Marcel Boudin",
+      "Job": "Civil",
+      "Grade": "Citoyen",
+      "Phone": "555-9846",
+      "Since": "2026-11-07T23:24:06.6115117+01:00"
+    },
+    "76561199441046302": {
+      "Name": "Anthony White",
+      "Job": "Armurier",
+      "Grade": "Vendeur",
+      "Phone": "555-6130",
+      "Since": "2026-11-11T23:09:04.1742883+01:00"
+    },
+    "76561199446533321": {
+      "Name": "Zinc Petrove",
+      "Job": "Civil",
+      "Grade": "Citoyen",
+      "Phone": "555-6745",
+      "Since": "2026-11-11T23:34:34.8927567+01:00"
+    },
+    "76561198721871202": {
+      "Name": "Ethan Walker",
+      "Job": "Civil",
+      "Grade": "Citoyen",
+      "Phone": "555-7103",
+      "Since": "2026-11-12T18:16:20.6541776+01:00"
+    },
+    "76561198760806719": {
+      "Name": "Abdel Crimi",
+      "Job": "Civil",
+      "Grade": "Citoyen",
+      "Phone": "555-4672",
+      "Since": "2026-11-12T22:35:02.8003563+01:00"
+    },
+    "76561198331201561": {
+      "Name": "Joey Herrera",
+      "Job": "Civil",
+      "Grade": "Citoyen",
+      "Phone": "555-4064",
+      "Since": "2026-11-15T23:36:32.1938774+01:00"
+    },
+    "76561198709374606": {
+      "Name": "Ryad Jakson",
+      "Job": "Civil",
+      "Grade": "Citoyen",
+      "Phone": "555-9102",
+      "Since": "2026-11-15T23:58:13.7576827+01:00"
+    }
+  },
+  "Updated": "2026-12-24T13:03:23.9618071Z"
+}
