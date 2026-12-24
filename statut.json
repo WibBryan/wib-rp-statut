@@ -5,7 +5,7 @@
   "Map": "",
   "ServerName": "",
   "Code": "",
-  "HostSteamId": "76561199441046302",
+  "HostSteamId": "",
   "Version": "0.7.0",
   "Protocol": 11,
   "ConnectedNames": [],
@@ -98,5 +98,5 @@
       "Since": "2026-11-15T23:58:13.7576827+01:00"
     }
   },
-  "Updated": "2026-12-24T13:24:10.6177447Z"
+  "Updated": "2026-12-24T13:26:49.2349779Z"
 }
