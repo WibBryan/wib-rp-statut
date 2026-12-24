@@ -1,14 +1,16 @@
 {
-  "Online": false,
-  "Players": 0,
-  "MaxPlayers": 0,
-  "Map": "",
+  "Online": true,
+  "Players": 1,
+  "MaxPlayers": 10,
+  "Map": "WIB EastCoast",
   "ServerName": "",
-  "Code": "",
-  "HostSteamId": "",
+  "Code": "LJ2E9OQC",
+  "HostSteamId": "76561199441046302",
   "Version": "0.7.0",
   "Protocol": 11,
-  "ConnectedNames": [],
+  "ConnectedNames": [
+    "Anthony White"
+  ],
   "WhitelistEnabled": true,
   "Whitelist": [
     "76561199441046302",
@@ -98,5 +100,5 @@
       "Since": "2026-11-15T23:58:13.7576827+01:00"
     }
   },
-  "Updated": "2026-12-24T13:26:49.2349779Z"
+  "Updated": "2026-12-24T13:27:29.4602580Z"
 }
